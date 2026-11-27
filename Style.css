@@ -279,7 +279,8 @@ a:link {
 		font-size: 16px;
 	}
 	.bio-intro h1 {
-		font-size: 29px;
+		font-size: 30px;
+		padding-top: 100px;
 	}
 	.bio-intro h3 {
 		font-size: 22px;
