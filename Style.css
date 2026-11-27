@@ -1,0 +1,310 @@
+@import url(https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap);
+@import url(https://fonts.googleapis.com/css2?family=BBH+Bogle&display=swap);
+* {
+	margin: 0;
+	padding: 0;
+	font-family: "Poppins", sans-serif;
+	box-sizing: border-box;
+	scroll-behavior: smooth;
+	--link-color: #4a76ee;
+}
+/* NavBar and Header */
+
+.header {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	padding: 20px 10%;
+	display: flex;
+	justify-content: space-between;
+	background: white;
+	align-items: center;
+	z-index: 100;
+}
+
+.logo {
+	font-size: 30px;
+	color: black;
+	font-family: "BBH Bogle", sans-serif;
+	font-weight: 600;
+}
+.navbar a {
+	color: black;
+}
+.fa-github {
+	font-size: 40px;
+	float: right;
+}
+.fa-square-envelope {
+	font-size: 40px;
+	float: right;
+}
+.fa-square-linkedin {
+	font-size: 40px;
+	float: right;
+}
+
+/*Bio Page*/
+
+.bio {
+	height: 100vh;
+	display: flex;
+	align-items: center;
+	padding: 0 10%;
+	justify-content: center;
+}
+
+.bio-intro {
+	max-width: 600px;
+}
+
+.bio-intro h1 {
+	font-size: 45px;
+	font-weight: 700;
+}
+
+.bio-intro h3 {
+	font-size: 30px;
+	font-weight: 700;
+	color: blue;
+}
+.bio-intro p {
+	font-size: 18px;
+}
+
+.bio-intro img {
+	display: block;
+	width: 300px;
+	height: 300px;
+	margin: 0 auto;
+	border-radius: 50%;
+	object-fit: cover;
+	object-position: center 20%;
+}
+/*SKILLS SECTION*/
+.Skills {
+	padding: 0 10%;
+}
+.Skills h2 {
+	text-align: center;
+	font-size: 30px;
+}
+.Skills-txt {
+	text-align: center;
+	margin-bottom: 20px;
+}
+
+.cells {
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+	margin-bottom: 40px;
+}
+.gallery {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 8px;
+	width: 210px;
+	height: 125px;
+	padding: 10px 20px;
+	border: 1px solid #d3d3d3;
+}
+.gallery img {
+	width: 30px;
+	object-fit: contain;
+}
+
+/* Motive Section */
+.motive-section {
+	display: flex;
+	align-items: center;
+	padding: 0 10%;
+}
+
+.motive-section h2 {
+	text-align: center;
+	margin-top: 40px;
+}
+
+.motive-section .group p {
+	flex: auto;
+	text-align: center;
+	margin: 50px;
+}
+.motive-section .group img {
+	display: block;
+	width: 300px;
+	height: 300px;
+	border-radius: 50%;
+	object-fit: cover;
+	object-position: center 20%;
+	float: left;
+	margin-right: 40px;
+	margin-bottom: 10px;
+}
+
+/*EVERYDAY APPS */
+.Apps {
+	align-items: center;
+	padding: 0 10%;
+}
+
+.Apps h2 {
+	text-align: center;
+	margin-bottom: 50px;
+}
+
+.app-showcase {
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+}
+.apps-section {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+
+	width: 75%;
+	height: auto;
+	margin: 10px;
+}
+
+.apps-section img {
+	width: 100px;
+	object-fit: contain;
+	margin: 0 auto;
+	display: block;
+	transition:
+		transform 0.25s ease,
+		filter 0.25s ease;
+}
+
+.apps-section h3 {
+	text-align: center;
+}
+.apps-section p {
+	text-align: center;
+}
+a:link {
+	text-decoration: none;
+	color: black;
+}
+.apps-section img:hover {
+	transform: translateY(-6px) scale(1.1);
+	filter: drop-shadow(0 8px 10px rgba(0, 0, 0, 0.25));
+}
+
+/* Contact Section */
+.contact-section {
+	padding: 0 10%;
+	margin-bottom: 100px;
+}
+
+.contact-section h2 {
+	font-size: 35px;
+	margin-top: 20px;
+}
+
+.contact-section .group {
+	display: flex;
+	gap: 50px;
+}
+
+.contact-section .group .text {
+	flex: 3;
+}
+.contact-section .group form {
+	flex: 3;
+	display: flex;
+	flex-direction: column;
+}
+
+.contact-section .group form input,
+.contact-section .group form textarea {
+	font-family: "Poppins", sans-serif;
+	border: 2px solid var(--link-color);
+	background-color: transparent;
+	margin-bottom: 15px;
+	padding: 10px;
+	outline: none;
+	resize: none;
+}
+
+.contact-section .group form button {
+	font-size: 16px;
+	font-family: "Poppins", sans-serif;
+	color: white;
+	border: none;
+	background-color: var(--link-color);
+	height: 50px;
+	cursor: pointer;
+	transition: 0.1s;
+}
+.contact-section .group form button:hover {
+	filter: brightness(0.9);
+}
+
+@media (max-width: 740px) {
+	.contact-section .group {
+		flex-direction: column;
+	}
+	.contact-section h2 {
+		text-align: center;
+		margin-top: 20px;
+	}
+	.motive-section .group img {
+		float: none;
+		margin: 0 auto 20px;
+		max-width: 100%;
+		height: auto;
+		aspect-ratio: 1;
+	}
+	.motive-section .group p {
+		margin: 0 0 40px;
+	}
+	.motive-section h2 {
+		margin-bottom: 20px;
+	}
+
+	.footer h2 {
+		font-size: 15px;
+	}
+}
+
+@media (max-width: 393px) {
+	body {
+		font-size: 16px;
+	}
+	.bio-intro h1 {
+		font-size: 30px;
+	}
+	.bio-intro h3 {
+		font-size: 22px;
+	}
+	.bio-intro img {
+		width: 220px;
+		height: 220px;
+	}
+	.header {
+		font-size: 16px;
+	}
+
+	.footer h2 {
+		font-size: 16px;
+	}
+}
+.footer {
+	align-items: center;
+	background-color: white;
+	padding: 20px 10%;
+	display: flex;
+	justify-content: space-between;
+}
+.footer h2 {
+	text-align: right;
+	font-family: "Times New Roman", Times, serif;
+	font-size: 20px;
+}
