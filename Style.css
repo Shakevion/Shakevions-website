@@ -7,6 +7,7 @@
 	box-sizing: border-box;
 	scroll-behavior: smooth;
 	--link-color: #4a76ee;
+	scroll-behavior: smooth;
 }
 /* NavBar and Header */
 
@@ -21,8 +22,18 @@
 	background: white;
 	align-items: center;
 	z-index: 100;
+	animation: fadeInUp 1.5s;
 }
-
+@keyframes fadeInUp {
+	0% {
+		transform: translateY(50%);
+		opacity: 0;
+	}
+	100% {
+		transform: translateY(0%);
+		opacity: 1;
+	}
+}
 .logo {
 	font-size: 30px;
 	color: black;
@@ -53,6 +64,7 @@
 	align-items: center;
 	padding: 0 10%;
 	justify-content: center;
+	animation: fadeInUp 1.5s;
 }
 
 .bio-intro {
@@ -62,6 +74,7 @@
 .bio-intro h1 {
 	font-size: 45px;
 	font-weight: 700;
+	text-align: center;
 }
 
 .bio-intro h3 {
@@ -81,7 +94,9 @@
 	border-radius: 50%;
 	object-fit: cover;
 	object-position: center 20%;
+	border: 3px solid blue;
 }
+
 /*SKILLS SECTION*/
 .Skills {
 	padding: 0 10%;
@@ -143,6 +158,22 @@
 	float: left;
 	margin-right: 40px;
 	margin-bottom: 10px;
+	animation: fade-in linear 1s forwards;
+	animation-timeline: view();
+	animation-range-start: cover;
+	animation-range-end: 700px;
+}
+
+@keyframes fade-in {
+	from {
+		scale: 0.8;
+		opacity: 0;
+		filter: blur(10px);
+	}
+	to {
+		scale: 1;
+		opacity: 1;
+	}
 }
 
 /*EVERYDAY APPS */
@@ -268,13 +299,16 @@ a:link {
 	.motive-section h2 {
 		margin-bottom: 20px;
 	}
-
+	.bio-intro h1 {
+		padding-top: 10px;
+		font-size: 30px;
+	}
 	.footer h2 {
 		font-size: 15px;
 	}
 }
 
-@media (max-width: 393px) {
+@media (max-width: 395px) {
 	body {
 		font-size: 16px;
 	}
@@ -290,7 +324,7 @@ a:link {
 		height: 220px;
 	}
 	.header {
-		font-size: 16px;
+		font-size: 10px;
 	}
 
 	.footer h2 {
