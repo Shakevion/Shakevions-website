@@ -96,7 +96,10 @@
 	object-position: center 20%;
 	border: 3px solid blue;
 }
-
+.bio-intro img:hover {
+	transition: ease 2s;
+	transform: rotate(360deg);
+}
 /*SKILLS SECTION*/
 .Skills {
 	padding: 0 10%;
@@ -105,16 +108,13 @@
 	text-align: center;
 	font-size: 30px;
 }
-.Skills-txt {
-	text-align: center;
-	margin-bottom: 20px;
-}
 
 .cells {
 	display: flex;
 	justify-content: center;
 	flex-wrap: wrap;
 	margin-bottom: 40px;
+	margin-top: 10px;
 }
 .gallery {
 	display: flex;
@@ -277,7 +277,50 @@ a:link {
 .contact-section .group form button:hover {
 	filter: brightness(0.9);
 }
-
+.footer {
+	align-items: center;
+	background-color: white;
+	padding: 20px 10%;
+	display: flex;
+	justify-content: space-between;
+}
+.footer h2 {
+	font-family: "Times New Roman", Times, serif;
+	font-size: 20px;
+}
+/* Responsiveness */
+@media (max-width: 400px) {
+	body {
+		font-size: 16px;
+	}
+	.bio-intro h1 {
+		font-size: 30px;
+		padding-top: 50px;
+	}
+	.bio-intro h3 {
+		font-size: 22px;
+	}
+	.bio-intro img {
+		width: 220px;
+		height: 220px;
+	}
+	.contact-section .group .text {
+		flex: 3;
+		text-align: center;
+	}
+	.footer {
+		align-items: center;
+		background-color: white;
+		padding: 20px 10%;
+		display: flex;
+		justify-content: space-between;
+		flex-direction: column;
+	}
+	.footer h2 {
+		font-size: 40px;
+	}
+}
+/* Responsiveness for phones with a 740 width */
 @media (max-width: 740px) {
 	.contact-section .group {
 		flex-direction: column;
@@ -306,40 +349,4 @@ a:link {
 	.footer h2 {
 		font-size: 15px;
 	}
-}
-
-@media (max-width: 395px) {
-	body {
-		font-size: 16px;
-	}
-	.bio-intro h1 {
-		font-size: 30px;
-		padding-top: 100px;
-	}
-	.bio-intro h3 {
-		font-size: 22px;
-	}
-	.bio-intro img {
-		width: 220px;
-		height: 220px;
-	}
-	.header {
-		font-size: 10px;
-	}
-
-	.footer h2 {
-		font-size: 16px;
-	}
-}
-.footer {
-	align-items: center;
-	background-color: white;
-	padding: 20px 10%;
-	display: flex;
-	justify-content: space-between;
-}
-.footer h2 {
-	text-align: right;
-	font-family: "Times New Roman", Times, serif;
-	font-size: 20px;
 }
