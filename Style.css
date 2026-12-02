@@ -12,7 +12,6 @@
 /* NavBar and Header */
 
 .header {
-	position: fixed;
 	top: 0;
 	left: 0;
 	width: 100%;
@@ -59,7 +58,7 @@
 /*Bio Page*/
 
 .bio {
-	height: 100vh;
+	height: auto;
 	display: flex;
 	align-items: center;
 	padding: 0 10%;
@@ -68,19 +67,23 @@
 }
 
 .bio-intro {
-	max-width: 600px;
+	width: 600px;
+	height: auto;
+	margin-bottom: 40px;
 }
 
 .bio-intro h1 {
 	font-size: 45px;
 	font-weight: 700;
 	text-align: center;
+	margin-bottom: 15px;
 }
 
 .bio-intro h3 {
 	font-size: 30px;
 	font-weight: 700;
 	color: blue;
+	margin-bottom: 10px;
 }
 .bio-intro p {
 	font-size: 18px;
@@ -95,14 +98,16 @@
 	object-fit: cover;
 	object-position: center 20%;
 	border: 3px solid blue;
+	margin-bottom: 15px;
 }
 .bio-intro img:hover {
-	transition: ease 2s;
+	transition: ease 1.5s;
 	transform: rotate(360deg);
 }
 /*SKILLS SECTION*/
 .Skills {
 	padding: 0 10%;
+	margin-top: 50px;
 }
 .Skills h2 {
 	text-align: center;
@@ -116,6 +121,7 @@
 	margin-bottom: 40px;
 	margin-top: 10px;
 }
+
 .gallery {
 	display: flex;
 	justify-content: center;
@@ -133,35 +139,46 @@
 
 /* Motive Section */
 .motive-section {
-	display: flex;
-	align-items: center;
-	padding: 0 10%;
+	width: 100%;
+	max-width: 800px;
+	margin: 0 auto;
+	padding: 40px 20px;
 }
 
 .motive-section h2 {
 	text-align: center;
-	margin-top: 40px;
+	margin-bottom: 20px;
 }
 
-.motive-section .group p {
-	flex: auto;
-	text-align: center;
-	margin: 50px;
+/* Forces top-to-bottom centered stack on desktop AND mobile */
+.motive-section .group {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 20px;
 }
+
 .motive-section .group img {
 	display: block;
+	float: none;
 	width: 300px;
 	height: 300px;
+	max-width: 100%;
+	margin: 0 auto;
 	border-radius: 50%;
 	object-fit: cover;
 	object-position: center 20%;
-	float: left;
-	margin-right: 40px;
-	margin-bottom: 10px;
 	animation: fade-in linear 1s forwards;
 	animation-timeline: view();
 	animation-range-start: cover;
 	animation-range-end: 700px;
+}
+
+.motive-section .group p {
+	width: 100%;
+	line-height: 1.6;
+	margin: 0 0 40px;
+	text-align: center;
 }
 
 @keyframes fade-in {
@@ -184,7 +201,7 @@
 
 .Apps h2 {
 	text-align: center;
-	margin-bottom: 50px;
+	margin-bottom: 40px;
 }
 
 .app-showcase {
@@ -197,14 +214,13 @@
 	justify-content: center;
 	align-items: center;
 	flex-direction: column;
-
 	width: 75%;
 	height: auto;
 	margin: 10px;
 }
 
 .apps-section img {
-	width: 100px;
+	max-width: 100px;
 	object-fit: contain;
 	margin: 0 auto;
 	display: block;
@@ -293,9 +309,10 @@ a:link {
 	body {
 		font-size: 16px;
 	}
+
 	.bio-intro h1 {
-		font-size: 30px;
-		padding-top: 50px;
+		font-size: 20px;
+		padding-top: 20px;
 	}
 	.bio-intro h3 {
 		font-size: 22px;
